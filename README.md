@@ -1,69 +1,37 @@
-Here is a README file for your portfolio project:
+# Siddharth Nautiyal · Portfolio
 
----
+Personal portfolio site: **https://sid0702.github.io/Portfolio/**
 
-# Siddharth Nautiyal's Portfolio
+Software Engineer at Mismo Systems with an MSc in Data Science. The site collects my work in analytics & BI, AI & LLM apps, data engineering and data science & ML, with a filter for each.
 
-## Personal Information
-- **Name:** Siddharth Nautiyal
-- **Registration No:** 23122034
-- **Class:** MSc Data Science
-- **Email:** siddharth.nautiyal@msds.christuniversity.in
-- **Phone:** +91-9410579207
+## What's inside
 
-## Project Information
-### Course: CAC-1
-- **Question:** Portfolio
-- **Link to Portfolio:** [CAC-01 Portfolio](https://sid0702.github.io/Portfolio/)
+```
+index.html        the whole page (hero, work, experience, skills, contact)
+css/style.css     styles, light theme, responsive from phone to desktop
+js/main.js        project filter buttons
+assets/           photo and favicon
+```
 
-## Project Description
-This project is a personal portfolio website created to showcase my skills, projects, and contact information. The portfolio is built using HTML, CSS, and JavaScript, and it is designed to be responsive and visually appealing.
+Plain HTML, CSS and JavaScript. No build step, so GitHub Pages serves it as is.
 
-## Sections of the Portfolio
-1. **Home**
-   - Introduction and brief description of who I am and what I do.
-   - A professional photograph of myself.
-   - A link to download my CV.
+## Run it locally
 
-2. **Skills**
-   - A section listing the technical skills I possess, including:
-     - Python
-     - R
-     - HTML
-     - CSS
-     - JavaScript
-     - Excel
+Open `index.html` in a browser, or run:
 
-3. **Projects**
-   - A showcase of my projects with descriptions and links to the live demos or repositories.
+```bash
+python3 -m http.server 8000
+```
 
-4. **Contact**
-   - Contact information including phone number and email address.
-   - Links to my social media profiles (GitHub, LinkedIn, Instagram).
+and visit http://localhost:8000.
 
-## Screenshots
-### Home
-![Home](https://github.com/Sid0702/Portfolio/blob/main/images/Screenshot%202024-06-24%20131657.png)
+## Editing
 
-### Skills
-![Skills](https://github.com/Sid0702/Portfolio/blob/main/images/Screenshot%202024-06-24%20131742.png)
+- **Add a project:** copy an `<article class="card">` block in `index.html`, and set `data-tracks` to one or more of `bi ai de ml`. The filter counts update themselves.
+- **Add a screenshot to a featured card:** put the image in `assets/projects/` and replace the icon inside that card's `card-visual` block with an `<img>` (there's a comment showing where).
 
-### Contact
-![Contact](https://github.com/Sid0702/Portfolio/blob/main/images/Screenshot%202024-06-24%20131757.png)
+## Contact
 
-## How to Run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/sid0702/Portfolio.git
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd Portfolio
-   ```
-3. Open `index.html` in your web browser to view the portfolio.
-
-## Acknowledgments
-- Special thanks to my mentors and peers for their support and feedback.
-- Icons and images used in this project are sourced from various free resources.
-
----
+- Email: siddharthnautiyalofficial@gmail.com
+- LinkedIn: https://www.linkedin.com/in/nautiyalsiddharth
+- GitHub: https://github.com/Sid0702
